@@ -11,10 +11,12 @@
   },
   "dependencies": {
     "@fontsource-variable/geist": "^5.2.8",
+    "axios": "^1.13.6",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
+    "express": "^5.2.1",
     "lucide-react": "^0.577.0",
-    "postgres": "^3.4.8",
+    "pg": "^8.20.0",
     "radix-ui": "^1.4.3",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
