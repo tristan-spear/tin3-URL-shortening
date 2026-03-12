@@ -6,6 +6,7 @@ import { createClient } from '@supabase/supabase-js';
 const app = express();
 dotenv.config();
 
-const db = new pg.Client({
+const db = createClient(
+    process.env.VITE_SUPABASE_URL,
 
-})
+)
